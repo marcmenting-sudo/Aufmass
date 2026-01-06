@@ -1,0 +1,37 @@
+
+:root{color-scheme:dark;}
+*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;}
+body{margin:0;background:#050814;color:#e7eefb;}
+a{color:inherit}
+.container{max-width:1100px;margin:0 auto;padding:24px;}
+.h1{font-size:24px;font-weight:800;margin:0;display:flex;gap:10px;align-items:center;}
+.p{color:#a9b4c2;margin:6px 0 0;font-size:13px;line-height:1.4;}
+.row{display:flex;gap:10px;flex-wrap:wrap;}
+.btn{border:0;background:#2563eb;color:white;padding:10px 14px;border-radius:16px;font-weight:700;cursor:pointer}
+.btn.secondary{background:#1a2436}
+.btn.ghost{background:transparent;border:1px solid #27324a}
+.card{background:rgba(18,26,36,.75);border:1px solid #1d273a;border-radius:20px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.card .pad{padding:14px}
+.kpi{font-size:28px;font-weight:900;margin-top:4px}
+.kpi small{font-size:14px;color:#a9b4c2;font-weight:700}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.grid12{display:grid;grid-template-columns:5fr 7fr;gap:12px}
+@media(max-width:900px){.grid12{grid-template-columns:1fr}}
+.input{width:100%;padding:10px 12px;border-radius:14px;background:rgba(5,8,20,.55);border:1px solid #22304a;color:#e7eefb}
+.badge{display:inline-flex;gap:6px;align-items:center;padding:6px 10px;border-radius:14px;background:#141c2b;border:1px solid #26324a;color:#d5def0;font-size:12px;font-weight:700}
+.sep{height:1px;background:#22304a;margin:14px 0}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{border-radius:18px;border:1px solid #22304a;background:rgba(5,8,20,.35);padding:12px;cursor:pointer}
+.item.active{border-color:#3b82f6;background:rgba(5,8,20,.6)}
+.item h3{margin:0;font-size:14px}
+.item .meta{margin-top:6px;color:#a9b4c2;font-size:12px}
+.tabs{display:flex;gap:8px;background:rgba(5,8,20,.35);border:1px solid #22304a;border-radius:18px;padding:6px}
+.tab{padding:8px 12px;border-radius:14px;font-weight:800;font-size:12px;color:#cfe0ff;cursor:pointer}
+.tab.active{background:#0d1530;border:1px solid #2f4170}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:900px){.kv{grid-template-columns:1fr}}
+.kv .card{background:rgba(5,8,20,.35)}
+.label{font-size:12px;color:#a9b4c2}
+.value{font-size:22px;font-weight:900;margin-top:4px}
+.small{font-size:12px;color:#a9b4c2}
